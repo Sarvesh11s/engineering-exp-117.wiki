@@ -1,11 +1,9 @@
-Hello ## 
-## welcome to 
-### engineering exploration
+# welcome to team A6
+## Team A6 Prof. Sushant J
+### Team details:
+|Sl.No|Roll.No|Photograph|Name|Address|Branch|Contact No.|
+|-----|-------|---------|----|-------|------|-------|
+|1.|117|![IMG_20210610_200956](https://user-images.githubusercontent.com/120018107/206918555-22329353-43f8-4e6c-9fd2-97f188402d7f.jpg)|Sarvesh Shindolkar|Good shed road Belgaum 590001|Mechanical|8296046967|
 
 
-<img src="https://user-images.githubusercontent.com/120018107/206161912-797bcfb5-50f8-4b7e-bee0-6cd0191b5a99.jpg?w=20https://user-images.githubusercontent.com/120018107/206161912-797bcfb5-50f8-4b7e-bee0-6cd0191b5a99.jpg?w=200000"height"width="100"/>
 
-|sl.No|Name|branch|hobbies|photo|
-|-----|----|------|-------|-----|
-|1.|sarvesh|Me|cricket|
-<img src="https://user-images.githubusercontent.com/120018107/206161912-797bcfb5-50f8-4b7e-bee0-6cd0191b5a99.jpg?w=20https://user-images.githubusercontent.com/120018107/206161912-797bcfb5-50f8-4b7e-bee0-6cd0191b5a99.jpg?w=200000"height"width="100"/>|
