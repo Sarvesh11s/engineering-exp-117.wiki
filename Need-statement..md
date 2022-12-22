@@ -12,4 +12,4 @@
 |7.|Should the gate be opened and closed manually or automaticlly.|Semi automatic|Objective|
 |8.|Any indication is requried while the gate is opening?|Yes|Function|
 |9.|What is your budget to propose this gate.|upto rupees 3000/-|Constraint|
-|10.|Any advanced feature that should be added proposed gate?|Yes|Objective|a
+|10.|Any advanced feature that should be added proposed gate?|Yes|Objective|
