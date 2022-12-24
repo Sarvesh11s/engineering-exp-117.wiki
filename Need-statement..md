@@ -1,4 +1,4 @@
-# NEED STATEMENT:
+ # NEED STATEMENT:
 ## QUESTION AND ANSWERS
 
 |Sl No.|Questions|Answers|Objective/Constraint\Function|
@@ -13,3 +13,11 @@
 |8.|Any indication is requried while the gate is opening?|Yes|Function|
 |9.|What is your budget to propose this gate.|upto rupees 3000/-|Constraint|
 |10.|Any advanced feature that should be added proposed gate?|Yes|Objective|
+### Basic survey and requirment
+|SL.no.|Observation from surveys|Requirments|
+|------|------------------------|-----------|
+|1.|Automatic opening\closing of gate|It should be semi automatic|
+|2.|Design|It should be aesthetic|
+|3.|Cost|It should be within the budget|
+|4.|Security|Control vehicular access for opening\closing of gate|
+|5.|
