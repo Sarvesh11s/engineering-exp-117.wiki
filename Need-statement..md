@@ -41,6 +41,7 @@ A residential society building needs a gate to enhance their security.It should 
 A residential society building needs a semi automatic security gate which should be assembled within 20ft x 10ft = 200sqft only one gate is requried for entry and exit of the vehicles and approximately 50 vehicles are likely to pass through the gate per day.It should be within the budget and the cost should not exceed 3000/-.
 ### 2.5 Identifing functions
 |SL.no|Function|
+|-----|--------|
 |1.|sliding gate|
 |2.|An indication requried for opening/closing of gate|
 ### 2.5.1 Problem defination version C
